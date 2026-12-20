@@ -16,7 +16,7 @@
 - [Steven Lynn's Blog](https://blog.stv.pm/)
 - [Longlin's Blog](https://blog.longlin.tech/)
 - [Makoto - IN YOUR HEART](https://ylk.ink/)
-- [R. Mutt Furnishings](https://rmuttfurnishings.org/)
+- [Decor 1917](https://decor1917.org/)
 - [Hakadao](https://hakadao.cc/)
 
 
